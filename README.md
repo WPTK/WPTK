@@ -48,15 +48,15 @@ Audiobook: 🎧 *Empire of the Air: The Men Who Made Radio* by Tom Lewis
 **Overhead**
 
 <!-- PLANES:START -->
-**2,800 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,898 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 272 | Southwest Airlines | 255 |
-| Boeing 737 MAX 8 | 210 | American Airlines | 255 |
-| Airbus A321 | 160 | Delta Air Lines | 233 |
-| Airbus A320 | 155 | United Airlines | 163 |
-| Airbus A321neo | 115 | JetBlue Airways | 126 |
+| Boeing 737-800 | 267 | American Airlines | 272 |
+| Boeing 737 MAX 8 | 232 | Southwest Airlines | 265 |
+| Airbus A321 | 176 | Delta Air Lines | 222 |
+| Airbus A320 | 160 | United Airlines | 171 |
+| Airbus A321neo | 111 | JetBlue Airways | 143 |
 <!-- PLANES:END -->
 
 </td>
@@ -65,11 +65,11 @@ Audiobook: 🎧 *Empire of the Air: The Men Who Made Radio* by Tom Lewis
 <!-- BLOG:START -->
 **Latest from [Working Copy_final_this_one](https://blog.wptk.org)**
 
+- Nov 20, 2026 | [Ubiquiti makes shitty UniFi products, and I keep buying them](https://blog.wptk.org/2026/11/ubiquiti-makes-shitty-unifi-products-and-i-keep-buying-them/)
 - Nov 14, 2026 | [My 24 hours as a doomer](https://blog.wptk.org/2026/11/my-24-hours-as-a-doomer/)
 - Oct 25, 2026 | [Talking Robots: Kipple’s First Two Days](https://blog.wptk.org/2026/10/talking-robots-kipples-first-two-days/)
 - Oct 20, 2026 | [Adventures in Vibecoding Part 2: Robot Boogaloo (and AI agents get slightly better at coding)](https://blog.wptk.org/2026/10/adventures-in-vibecoding-part-2-robot-boogaloo-and-ai-agents-get-slightly-better-at-coding/)
 - Oct 17, 2026 | [The Shape of Grief a Decade Later](https://blog.wptk.org/2026/10/the-shape-of-grief-a-decade-later/)
-- Oct 14, 2026 | [I Wonder What Planes Flew Over When I Was a Kid](https://blog.wptk.org/2026/10/i-wonder-what-planes-flew-over-when-i-was-a-kid/)
 <!-- BLOG:END -->
 
 </td>
