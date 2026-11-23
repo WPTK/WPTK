@@ -48,15 +48,15 @@ Audiobook: 🎧 *Empire of the Air: The Men Who Made Radio* by Tom Lewis
 **Overhead**
 
 <!-- PLANES:START -->
-**2,888 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,939 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 299 | Southwest Airlines | 340 |
-| Boeing 737 MAX 8 | 272 | American Airlines | 283 |
-| Airbus A321 | 184 | Delta Air Lines | 246 |
-| Airbus A320 | 148 | United Airlines | 197 |
-| Boeing 737-700 | 126 | JetBlue Airways | 150 |
+| Boeing 737-800 | 280 | American Airlines | 277 |
+| Boeing 737 MAX 8 | 240 | Southwest Airlines | 275 |
+| Airbus A321 | 180 | Delta Air Lines | 222 |
+| Airbus A320 | 172 | United Airlines | 182 |
+| Airbus A321neo | 115 | JetBlue Airways | 155 |
 <!-- PLANES:END -->
 
 </td>
