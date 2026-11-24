@@ -31,13 +31,13 @@ I build small tools I want to use myself, mostly around reading, planes and weat
 
 <!-- BOOKS:START -->
 **Current:**  
+Audiobook: 🎧 *The Anarchy: The Relentless Rise of the East India Company* by William Dalrymple  
 eBook: 📖 *1632* by Eric Flint  
-Audiobook: 🎧 *Empire of the Air: The Men Who Made Radio* by Tom Lewis  
 
 📖 **Last read:** *The End of Everything* by M. John Harrison · 213/350 · Nov 16, 2026  
-🎧 **Last listen:** *Den of Thieves* by James B. Stewart · 297/350 · Nov 16, 2026  
+🎧 **Last listen:** *Empire of the Air: The Men Who Made Radio* by Tom Lewis · 175/350 · Nov 23, 2026  
 
-633 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
+634 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
 <!-- BOOKS:END -->
 
 </td>
@@ -48,15 +48,15 @@ Audiobook: 🎧 *Empire of the Air: The Men Who Made Radio* by Tom Lewis
 **Overhead**
 
 <!-- PLANES:START -->
-**2,939 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,770 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 280 | American Airlines | 277 |
-| Boeing 737 MAX 8 | 240 | Southwest Airlines | 275 |
-| Airbus A321 | 180 | Delta Air Lines | 222 |
-| Airbus A320 | 172 | United Airlines | 182 |
-| Airbus A321neo | 115 | JetBlue Airways | 155 |
+| Boeing 737-800 | 265 | Southwest Airlines | 283 |
+| Boeing 737 MAX 8 | 218 | American Airlines | 253 |
+| Airbus A321 | 175 | Delta Air Lines | 211 |
+| Airbus A320 | 147 | United Airlines | 175 |
+| Airbus A321neo | 103 | JetBlue Airways | 119 |
 <!-- PLANES:END -->
 
 </td>
