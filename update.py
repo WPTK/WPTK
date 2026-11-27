@@ -161,6 +161,7 @@ def main():
         git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, check=True)
         git("add", "README.md")
         git("commit", "-q", "-m", "readme: refresh")
+        git("pull", "--rebase", "-q")  # remote edits (e.g. a license added on github.com) otherwise reject the push forever
         git("push", "-q")
     return 0
 
