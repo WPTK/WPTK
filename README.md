@@ -48,15 +48,15 @@ eBook: 📖 *1632* by Eric Flint
 **Overhead**
 
 <!-- PLANES:START -->
-**1,488 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,487 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 161 | Delta Air Lines | 177 |
-| Boeing 737 MAX 8 | 153 | Southwest Airlines | 158 |
-| Airbus A321 | 125 | American Airlines | 148 |
-| Airbus A320 | 105 | United Airlines | 118 |
-| Airbus A321neo | 93 | JetBlue Airways | 116 |
+| Boeing 737-800 | 245 | Southwest Airlines | 282 |
+| Boeing 737 MAX 8 | 217 | American Airlines | 216 |
+| Airbus A321 | 148 | Delta Air Lines | 207 |
+| Airbus A320 | 133 | United Airlines | 165 |
+| Airbus A321neo | 107 | JetBlue Airways | 128 |
 <!-- PLANES:END -->
 
 </td>
