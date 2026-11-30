@@ -48,15 +48,15 @@ eBook: 📖 *1632* by Eric Flint
 **Overhead**
 
 <!-- PLANES:START -->
-**3,140 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**3,429 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 273 | Southwest Airlines | 330 |
-| Boeing 737 MAX 8 | 252 | American Airlines | 241 |
-| Airbus A321 | 176 | Delta Air Lines | 230 |
-| Airbus A320 | 163 | United Airlines | 177 |
-| Boeing 737-700 | 121 | JetBlue Airways | 138 |
+| Boeing 737-800 | 272 | Southwest Airlines | 293 |
+| Boeing 737 MAX 8 | 248 | American Airlines | 261 |
+| Airbus A321 | 174 | Delta Air Lines | 211 |
+| Airbus A320 | 168 | United Airlines | 185 |
+| Airbus A321neo | 119 | JetBlue Airways | 150 |
 <!-- PLANES:END -->
 
 </td>
@@ -65,11 +65,11 @@ eBook: 📖 *1632* by Eric Flint
 <!-- BLOG:START -->
 **Latest from [Working Copy_final_this_one](https://blog.wptk.org)**
 
+- Nov 29, 2026 | [Hurry up and wait: a Thanksgiving in 17 thermometer readings](https://blog.wptk.org/2026/11/hurry-up-and-wait-a-thanksgiving-in-17-thermometer-readings/)
 - Nov 25, 2026 | [I built 21 ways to rate things out of 350](https://blog.wptk.org/2026/11/i-built-21-ways-to-rate-things-out-of-350/)
 - Nov 20, 2026 | [Ubiquiti makes shitty UniFi products, and I keep buying them](https://blog.wptk.org/2026/11/ubiquiti-makes-shitty-unifi-products-and-i-keep-buying-them/)
 - Nov 14, 2026 | [My 24 hours as a doomer](https://blog.wptk.org/2026/11/my-24-hours-as-a-doomer/)
 - Oct 25, 2026 | [Talking Robots: Kipple’s First Two Days](https://blog.wptk.org/2026/10/talking-robots-kipples-first-two-days/)
-- Oct 20, 2026 | [Adventures in Vibecoding Part 2: Robot Boogaloo (and AI agents get slightly better at coding)](https://blog.wptk.org/2026/10/adventures-in-vibecoding-part-2-robot-boogaloo-and-ai-agents-get-slightly-better-at-coding/)
 <!-- BLOG:END -->
 
 </td>
