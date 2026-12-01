@@ -31,13 +31,13 @@ I build small tools I want to use myself, mostly around reading, planes and weat
 
 <!-- BOOKS:START -->
 **Current:**  
-Audiobook: 🎧 *The Anarchy: The Relentless Rise of the East India Company* by William Dalrymple  
-eBook: 📖 *1632* by Eric Flint  
+Audiobook: 🎧 *Operation Paperclip: The Secret Intelligence Program to Bring Nazi Scientists to America* by Annie Jacobsen  
+eBook: 📖 *Ring of Fire* by Eric Flint  
 
-📖 **Last read:** *The End of Everything* by M. John Harrison · 213/350 · Nov 16, 2026  
-🎧 **Last listen:** *Empire of the Air: The Men Who Made Radio* by Tom Lewis · 175/350 · Nov 23, 2026  
+📖 **Last read:** *1632* by Eric Flint · 279/350 · Nov 27, 2026  
+🎧 **Last listen:** *The Anarchy: The Relentless Rise of the East India Company* by William Dalrymple · 178/350 · Nov 29, 2026  
 
-634 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
+636 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
 <!-- BOOKS:END -->
 
 </td>
@@ -48,15 +48,15 @@ eBook: 📖 *1632* by Eric Flint
 **Overhead**
 
 <!-- PLANES:START -->
-**3,429 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,980 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 272 | Southwest Airlines | 293 |
-| Boeing 737 MAX 8 | 248 | American Airlines | 261 |
-| Airbus A321 | 174 | Delta Air Lines | 211 |
-| Airbus A320 | 168 | United Airlines | 185 |
-| Airbus A321neo | 119 | JetBlue Airways | 150 |
+| Boeing 737-800 | 253 | Southwest Airlines | 292 |
+| Boeing 737 MAX 8 | 248 | American Airlines | 257 |
+| Airbus A321 | 186 | Delta Air Lines | 222 |
+| Airbus A320 | 152 | United Airlines | 172 |
+| Airbus A321neo | 123 | JetBlue Airways | 139 |
 <!-- PLANES:END -->
 
 </td>
