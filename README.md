@@ -48,15 +48,15 @@ eBook: 📖 *Ring of Fire* by Eric Flint
 **Overhead**
 
 <!-- PLANES:START -->
-**2,897 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,659 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737 MAX 8 | 269 | American Airlines | 296 |
-| Boeing 737-800 | 263 | Southwest Airlines | 271 |
-| Airbus A321 | 187 | Delta Air Lines | 249 |
-| Airbus A320 | 153 | United Airlines | 178 |
-| Boeing 737-900 | 122 | JetBlue Airways | 148 |
+| Boeing 737-800 | 290 | Southwest Airlines | 299 |
+| Boeing 737 MAX 8 | 269 | American Airlines | 297 |
+| Airbus A321 | 197 | Delta Air Lines | 249 |
+| Boeing 737-900 | 134 | United Airlines | 209 |
+| Airbus A320 | 128 | JetBlue Airways | 141 |
 <!-- PLANES:END -->
 
 </td>
