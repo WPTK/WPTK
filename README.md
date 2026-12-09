@@ -48,15 +48,15 @@ Audiobook: 🎧 *The AGI Chronicles: The Inside Story of the Race to Create an A
 **Overhead**
 
 <!-- PLANES:START -->
-**2,593 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,620 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 247 | Southwest Airlines | 248 |
-| Boeing 737 MAX 8 | 227 | American Airlines | 228 |
-| Airbus A321 | 156 | Delta Air Lines | 225 |
-| Airbus A320 | 134 | United Airlines | 167 |
-| Airbus A321neo | 107 | JetBlue Airways | 109 |
+| Boeing 737-800 | 229 | Southwest Airlines | 255 |
+| Boeing 737 MAX 8 | 193 | American Airlines | 234 |
+| Airbus A321 | 164 | Delta Air Lines | 231 |
+| Airbus A321neo | 110 | United Airlines | 174 |
+| Boeing 737-900 | 102 | JetBlue Airways | 114 |
 <!-- PLANES:END -->
 
 </td>
