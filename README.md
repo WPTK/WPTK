@@ -31,13 +31,13 @@ I build small tools I want to use myself, mostly around reading, planes and weat
 
 <!-- BOOKS:START -->
 **Current:**  
-eBook: 📖 *Ring of Fire* by Eric Flint  
-Audiobook: 🎧 *The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence* by Kevin Roose  
+Audiobook: 🎧 *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI* by Karen Hao  
+eBook: 📖 *Breakfast at Tiffany's* by Truman Capote  
 
-📖 **Last read:** *1632* by Eric Flint · 279/350 · Nov 27, 2026  
-🎧 **Last listen:** *Operation Paperclip: The Secret Intelligence Program to Bring Nazi Scientists to America* by Annie Jacobsen · 280/350 · Dec 6, 2026  
+📖 **Last read:** *Syrup* by Max Barry · 305/350 · Dec 14, 2026  
+🎧 **Last listen:** *Going Infinite: The Rise and Fall of a New Tycoon* by Michael Lewis · 319/350 · Dec 13, 2026  
 
-637 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
+641 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
 <!-- BOOKS:END -->
 
 </td>
@@ -48,15 +48,15 @@ Audiobook: 🎧 *The AGI Chronicles: The Inside Story of the Race to Create an A
 **Overhead**
 
 <!-- PLANES:START -->
-**2,980 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,227 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 302 | American Airlines | 315 |
-| Boeing 737 MAX 8 | 251 | Southwest Airlines | 306 |
-| Airbus A321 | 206 | Delta Air Lines | 255 |
-| Airbus A321neo | 149 | United Airlines | 198 |
-| Airbus A320 | 130 | JetBlue Airways | 126 |
+| Boeing 737-800 | 262 | American Airlines | 303 |
+| Boeing 737 MAX 8 | 192 | Delta Air Lines | 218 |
+| Airbus A321 | 184 | Southwest Airlines | 195 |
+| Airbus A320 | 144 | United Airlines | 173 |
+| Airbus A321neo | 120 | JetBlue Airways | 139 |
 <!-- PLANES:END -->
 
 </td>
