@@ -48,15 +48,15 @@ eBook: 📖 *Breakfast at Tiffany's* by Truman Capote
 **Overhead**
 
 <!-- PLANES:START -->
-**2,859 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**3,036 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 253 | Southwest Airlines | 251 |
-| Boeing 737 MAX 8 | 216 | American Airlines | 238 |
-| Airbus A321 | 173 | Delta Air Lines | 224 |
-| Airbus A321neo | 118 | United Airlines | 171 |
-| Airbus A320 | 118 | JetBlue Airways | 131 |
+| Boeing 737-800 | 266 | Southwest Airlines | 259 |
+| Boeing 737 MAX 8 | 235 | American Airlines | 251 |
+| Airbus A321 | 173 | Delta Air Lines | 233 |
+| Airbus A320 | 152 | United Airlines | 199 |
+| Airbus A321neo | 137 | JetBlue Airways | 138 |
 <!-- PLANES:END -->
 
 </td>
