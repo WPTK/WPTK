@@ -31,13 +31,13 @@ I build small tools I want to use myself, mostly around reading, planes and weat
 
 <!-- BOOKS:START -->
 **Current:**  
-Audiobook: 🎧 *Empire of AI: Dreams and Nightmares in Sam Altman's OpenAI* by Karen Hao  
-eBook: 📖 *Breakfast at Tiffany's* by Truman Capote  
+eBook: 📖 *Cat's Cradle* by Kurt Vonnegut  
+Audiobook: 🎧 *Co-Existence: The Next Phase of AI - From the Bestselling Author of Co-Intelligence* by Ethan Mollick  
 
-📖 **Last read:** *Syrup* by Max Barry · 305/350 · Dec 14, 2026  
-🎧 **Last listen:** *Going Infinite: The Rise and Fall of a New Tycoon* by Michael Lewis · 319/350 · Dec 13, 2026  
+📖 **Last read:** *A Christmas Memory* by Truman Capote · 340/350 · Dec 19, 2026  
+🎧 **Last listen:** *Co-Intelligence: Living and Working with AI* by Ethan Mollick · 329/350 · Dec 21, 2026  
 
-641 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
+647 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
 <!-- BOOKS:END -->
 
 </td>
@@ -48,15 +48,15 @@ eBook: 📖 *Breakfast at Tiffany's* by Truman Capote
 **Overhead**
 
 <!-- PLANES:START -->
-**2,921 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**3,005 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 305 | Southwest Airlines | 281 |
-| Boeing 737 MAX 8 | 248 | American Airlines | 274 |
-| Airbus A321 | 193 | Delta Air Lines | 250 |
-| Airbus A320 | 166 | United Airlines | 213 |
-| Airbus A321neo | 126 | JetBlue Airways | 155 |
+| Boeing 737-800 | 297 | Southwest Airlines | 316 |
+| Boeing 737 MAX 8 | 262 | Delta Air Lines | 280 |
+| Airbus A321 | 180 | American Airlines | 252 |
+| Airbus A320 | 161 | United Airlines | 208 |
+| Airbus A321neo | 135 | JetBlue Airways | 140 |
 <!-- PLANES:END -->
 
 </td>
