@@ -48,15 +48,15 @@ Audiobook: 🎧 *Co-Existence: The Next Phase of AI - From the Bestselling Autho
 **Overhead**
 
 <!-- PLANES:START -->
-**3,659 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**3,495 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 294 | Southwest Airlines | 307 |
-| Boeing 737 MAX 8 | 242 | Delta Air Lines | 285 |
-| Airbus A321 | 170 | American Airlines | 258 |
-| Airbus A320 | 155 | United Airlines | 201 |
-| Boeing 737-900 | 131 | JetBlue Airways | 124 |
+| Boeing 737-800 | 309 | Delta Air Lines | 285 |
+| Boeing 737 MAX 8 | 246 | American Airlines | 283 |
+| Airbus A321 | 181 | Southwest Airlines | 277 |
+| Airbus A320 | 170 | United Airlines | 223 |
+| Boeing 737-900 | 128 | JetBlue Airways | 152 |
 <!-- PLANES:END -->
 
 </td>
