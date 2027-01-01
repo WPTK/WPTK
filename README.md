@@ -31,13 +31,13 @@ I build small tools I want to use myself, mostly around reading, planes and weat
 
 <!-- BOOKS:START -->
 **Current:**  
-eBook: 📖 *Cat's Cradle* by Kurt Vonnegut  
-Audiobook: 🎧 *Co-Existence: The Next Phase of AI - From the Bestselling Author of Co-Intelligence* by Ethan Mollick  
+Audiobook: 🎧 *The Rise and Fall of the Artificial State* by Jill Lepore  
+eBook: 📖 *Detour* by Rob Hart, Jeff Rake  
 
-📖 **Last read:** *A Christmas Memory* by Truman Capote · 340/350 · Dec 19, 2026  
-🎧 **Last listen:** *Co-Intelligence: Living and Working with AI* by Ethan Mollick · 329/350 · Dec 21, 2026  
+📖 **Last read:** *Cat's Cradle* by Kurt Vonnegut · 293/350 · Dec 26, 2026  
+🎧 **Last listen:** *I Am Not a Robot: My Year Using AI to Do (Almost) Everything and Replace (Almost) Everyone* by Joanna Stern · 345/350 · Dec 28, 2026  
 
-647 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
+650 books rated so far, all of them at [wptk.org](https://wptk.org/ratings.html).
 <!-- BOOKS:END -->
 
 </td>
@@ -48,15 +48,15 @@ Audiobook: 🎧 *Co-Existence: The Next Phase of AI - From the Bestselling Autho
 **Overhead**
 
 <!-- PLANES:START -->
-**3,228 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,569 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 291 | Southwest Airlines | 293 |
-| Boeing 737 MAX 8 | 235 | American Airlines | 271 |
-| Airbus A321 | 193 | Delta Air Lines | 270 |
-| Airbus A320 | 161 | United Airlines | 219 |
-| Airbus A321neo | 129 | JetBlue Airways | 136 |
+| Boeing 737-800 | 261 | Southwest Airlines | 256 |
+| Boeing 737 MAX 8 | 230 | Delta Air Lines | 254 |
+| Airbus A321 | 171 | American Airlines | 253 |
+| Airbus A320 | 152 | United Airlines | 223 |
+| Boeing 737-900 | 121 | JetBlue Airways | 124 |
 <!-- PLANES:END -->
 
 </td>
