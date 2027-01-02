@@ -48,15 +48,15 @@ eBook: 📖 *Detour* by Rob Hart, Jeff Rake
 **Overhead**
 
 <!-- PLANES:START -->
-**2,569 aircraft** heard by my ADS-B receiver in the last 24 hours.
+**2,555 aircraft** heard by my ADS-B receiver in the last 24 hours.
 
 | Top types | | Top carriers | |
 |---|--:|---|--:|
-| Boeing 737-800 | 261 | Southwest Airlines | 256 |
-| Boeing 737 MAX 8 | 230 | Delta Air Lines | 254 |
-| Airbus A321 | 171 | American Airlines | 253 |
-| Airbus A320 | 152 | United Airlines | 223 |
-| Boeing 737-900 | 121 | JetBlue Airways | 124 |
+| Boeing 737-800 | 277 | Delta Air Lines | 257 |
+| Boeing 737 MAX 8 | 206 | American Airlines | 248 |
+| Airbus A321 | 160 | Southwest Airlines | 244 |
+| Airbus A320 | 149 | United Airlines | 203 |
+| Airbus A321neo | 122 | JetBlue Airways | 119 |
 <!-- PLANES:END -->
 
 </td>
@@ -65,11 +65,11 @@ eBook: 📖 *Detour* by Rob Hart, Jeff Rake
 <!-- BLOG:START -->
 **Latest from [Working Copy_final_this_one](https://blog.wptk.org)**
 
+- Jan 2, 2027 | [The ballad of Canyon Blue](https://blog.wptk.org/2027/01/the-ballad-of-canyon-blue/)
 - Dec 11, 2026 | [Eight and a half years of Discord: Visualizing the data](https://blog.wptk.org/2026/12/eight-and-a-half-years-of-discord-visualizing-the-data/)
 - Nov 29, 2026 | [Hurry up and wait: a Thanksgiving in 17 thermometer readings](https://blog.wptk.org/2026/11/hurry-up-and-wait-a-thanksgiving-in-17-thermometer-readings/)
 - Nov 25, 2026 | [I built 21 ways to rate things out of 350](https://blog.wptk.org/2026/11/i-built-21-ways-to-rate-things-out-of-350/)
 - Nov 20, 2026 | [Ubiquiti makes shitty UniFi products, and I keep buying them](https://blog.wptk.org/2026/11/ubiquiti-makes-shitty-unifi-products-and-i-keep-buying-them/)
-- Nov 14, 2026 | [My 24 hours as a doomer](https://blog.wptk.org/2026/11/my-24-hours-as-a-doomer/)
 <!-- BLOG:END -->
 
 </td>
